@@ -11,14 +11,7 @@
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=650&lines=Machine+Learning+Enthusiast;Exploring+Generative+AI;Building+AI+Projects;Always+Learning+Something+New" />
 
 <p>
-<a href="https://github.com/meenakshi930">
-<img src="https://img.shields.io/github/followers/meenakshi930?label=Followers&style=for-the-badge">
-</a>
-
-<a href="https://github.com/meenakshi930">
-<img src="https://img.shields.io/github/stars/meenakshi930?affiliations=OWNER&style=for-the-badge">
-</a>
-
+    
 <a href="https://komarev.com/ghpvc/?username=meenakshi930">
 <img src="https://komarev.com/ghpvc/?username=meenakshi930&style=for-the-badge">
 </a>
@@ -80,11 +73,10 @@ class Meenakshi:
 <img src="https://img.shields.io/badge/AI--900-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
 </p>
-
-| Certification | Issuer | Status |
-|---------------|--------|--------|
-| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | ✅ Completed |
-| Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | ✅ Completed |
+| Certification | Issuer | Status | Verify |
+|---------------|--------|--------|--------|
+| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | ✅ Completed | [View PDF](https://github.com/meenakshi930/meenakshi930/blob/main/Azure%20fundamental.pdf) |
+| Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | ✅ Completed | [View PDF](https://github.com/meenakshi930/meenakshi930/blob/main/Azure%20AI%20Fundamentals.pdf) |
 
 ---
 
