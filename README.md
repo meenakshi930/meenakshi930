@@ -2,131 +2,252 @@
 
 # 👩‍💻 Meenakshi Gupta
 
-<table>
-<tr>
-<td align="center">
+### AI/ML Student | B.Tech CSE (AIML) | AI Intern @ Redrob AI
 
-🤖 <b>AI/ML Explorer</b> • 🎓 <b>CSE (AIML)</b><br>
-🚀 Learning Machine Learning & Exploring Generative AI<br>
-💻 Python • NumPy • Pandas • Java • SQL
+🚀 Passionate about Machine Learning, Generative AI, and Building Real-World AI Applications
 
-</td>
-</tr>
-</table>
+💻 **Python • Java • SQL • NumPy • Pandas • Streamlit**
 
-<br>
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=650&lines=Machine+Learning+Enthusiast;Exploring+Generative+AI;Building+AI+Projects;Always+Learning+Something+New" />
 
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Learning+Machine+Learning;Exploring+Generative+AI;Solving+Problems+with+Python;Building+Projects+Every+Day&center=true&width=600&height=45">
+<p>
+<a href="https://github.com/meenakshi930">
+<img src="https://img.shields.io/github/followers/meenakshi930?label=Followers&style=for-the-badge">
+</a>
+
+<a href="https://github.com/meenakshi930">
+<img src="https://img.shields.io/github/stars/meenakshi930?affiliations=OWNER&style=for-the-badge">
+</a>
+
+<a href="https://komarev.com/ghpvc/?username=meenakshi930">
+<img src="https://komarev.com/ghpvc/?username=meenakshi930&style=for-the-badge">
+</a>
+</p>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+# 👩‍💻 About Me
 
 ```python
 class Meenakshi:
-    role = "CSE (AIML) Student"
 
-    learning = [
+    education = "B.Tech in Computer Science (AI & ML)"
+
+    role = "AI Intern @ Redrob AI"
+
+    currently_learning = [
         "Python",
+        "Machine Learning",
+        "Generative AI",
         "NumPy",
         "Pandas",
-        "Machine Learning"
+        "SQL",
+        "Data Structures & Algorithms (Java)"
     ]
 
     interests = [
         "Machine Learning",
-        "Generative AI"
+        "Generative AI",
+        "Applied AI"
     ]
 
-    goal = "ML & Generative AI Engineer"
+    goal = "ML Engineer | AI Engineer"
+
+    motto = "Learn. Build. Improve. Repeat."
 ```
 
 ---
 
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
-- Machine Learning Fundamentals
-- Generative AI & LLMs
-- Data Structures & Algorithms (Java)
-- SQL
-- Building AI Projects
-
----
-
-## 💻 Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+- 🌿 Machine Learning Fundamentals
+- 🤖 Generative AI & Large Language Models (LLMs)
+- 💻 Data Structures & Algorithms (Java)
+- 🐍 Python
+- 🗄️ SQL
+- 🚀 Building AI Projects
 
 ---
 
-## 🤖 AI / ML
+# 🏆 Certifications
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<p align="left">
 
----
+<img src="https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
-## 🛠️ Tools & Platforms
+<img src="https://img.shields.io/badge/AI--900-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+</p>
 
----
-
-## 📌 Featured Projects
-
-### 🤖 [AI Career Mentor Agent](https://github.com/meenakshi930/AI-Career-Mentor-Agent)
-
-An AI-powered career guidance application that analyzes users' skills, identifies skill gaps, and generates personalized learning roadmaps.
-
-**Tech Stack:** Python • Streamlit • Pandas
-
-**Features**
-- 🎯 Personalized career roadmap
-- 📊 Skill gap analysis
-- 📈 Match score calculation
-- 💡 Learning recommendations
-- 👨‍💻 Career role suggestions
+| Certification | Issuer | Status |
+|---------------|--------|--------|
+| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | ✅ Completed |
+| Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | ✅ Completed |
 
 ---
 
-### 🧑‍💼 [Redrob AI Candidate Ranker](https://github.com/meenakshi930/redrob-candidate-ranker)
+# 💻 Languages
 
-An AI-powered resume screening and candidate ranking system built during the Redrob AI Hackathon. It matches resumes with job descriptions and ranks candidates based on semantic similarity.
+<p>
 
-**Tech Stack:** Python • Streamlit • Pandas • NLP
+<img src="https://skillicons.dev/icons?i=python,java,mysql"/>
 
-**Features**
-- 📄 Resume parsing
-- 🎯 Job description matching
-- 📊 Candidate ranking
-- 🤖 AI-powered scoring
-- 📈 Recruiter-friendly dashboard
+</p>
 
 ---
 
-### 🏭 [AI Manufacturing Quality Prediction](https://github.com/meenakshi930/AI-Manufacturing-Quality-Prediction)
+# 🤖 AI / Data Science
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
+
+</p>
+
+---
+
+# 🛠️ Tools & Technologies
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+
+</p>
+
+---
+
+# 📌 Featured Projects
+
+## 🧑‍💼 Redrob AI Candidate Ranker
+
+A rule-based AI candidate ranking system developed during the **Redrob AI Hackathon (Hack2Skill)**. The application evaluates resumes against a Senior AI Engineer job description and ranks candidates using multiple scoring factors.
+
+**Tech Stack**
+
+- Python
+- Streamlit
+- Pandas
+- Docker
+
+### Features
+
+- 🎯 Resume Ranking
+- 🏷️ Skill Matching
+- 📈 Experience Scoring
+- 📊 Recruiter Dashboard
+- 🔍 Career Quality Analysis
+- 🛡️ Fraud Profile Detection
+
+🔗 **Repository:**  
+https://github.com/meenakshi930/redrob-candidate-ranker
+
+---
+
+## 🤖 AI Career Mentor Agent
+
+An AI-powered career guidance application that uses the **Google Gemini API** to analyze user skills, identify skill gaps, and generate personalized learning roadmaps.
+
+**Tech Stack**
+
+- Python
+- Streamlit
+- Pandas
+- Gemini API
+
+### Features
+
+- 🎯 Personalized Career Roadmap
+- 📊 Skill Gap Analysis
+- 📈 Match Score Calculation
+- 💡 Learning Recommendations
+- 👨‍💻 Career Suggestions
+
+🔗 **Repository:**  
+https://github.com/meenakshi930/AI-Career-Mentor-Agent
+
+---
+
+## 🏭 AI Manufacturing Quality Prediction
 
 A Machine Learning project that predicts manufacturing quality using production data and data analysis techniques.
 
-**Tech Stack:** Python • Pandas • Machine Learning
+**Tech Stack**
+
+- Python
+- Pandas
+- Machine Learning
+
+🔗 **Repository:**  
+https://github.com/meenakshi930/AI-Manufacturing-Quality-Prediction
 
 ---
 
-## 📫 Connect With Me
+# 📊 GitHub Statistics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meenakshi-gupta-aa30bb338)
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=meenakshi930&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meenakshi930&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=meenakshi930&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏅 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=meenakshi930&theme=tokyonight&row=1&column=7"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=meenakshi930&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/meenakshi-gupta-aa30bb338">
+
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
+</a>
+
+</p>
 
 ---
 
 <div align="center">
 
-### ✨ Learning AI • Building Projects • Growing Every Day
+## ✨ Learning AI • Building Projects • Growing Every Day ✨
+
+*"Success is built one commit at a time."*
 
 </div>
