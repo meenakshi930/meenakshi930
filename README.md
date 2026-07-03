@@ -48,9 +48,10 @@ class Meenakshi:
 ## 🌱 Currently Learning
 
 - Machine Learning Fundamentals
-- NumPy & Pandas
-- Generative AI
-- Data Structures & Algorithms
+- Generative AI & LLMs
+- Data Structures & Algorithms (Java)
+- SQL
+- Building AI Projects
 
 ---
 
@@ -80,7 +81,41 @@ class Meenakshi:
 
 ## 📌 Featured Projects
 
-🔹 AI Manufacturing Quality Prediction
+### 🤖 [AI Career Mentor Agent](https://github.com/meenakshi930/AI-Career-Mentor-Agent)
+
+An AI-powered career guidance application that analyzes users' skills, identifies skill gaps, and generates personalized learning roadmaps.
+
+**Tech Stack:** Python • Streamlit • Pandas
+
+**Features**
+- 🎯 Personalized career roadmap
+- 📊 Skill gap analysis
+- 📈 Match score calculation
+- 💡 Learning recommendations
+- 👨‍💻 Career role suggestions
+
+---
+
+### 🧑‍💼 [Redrob AI Candidate Ranker](https://github.com/meenakshi930/redrob-candidate-ranker)
+
+An AI-powered resume screening and candidate ranking system built during the Redrob AI Hackathon. It matches resumes with job descriptions and ranks candidates based on semantic similarity.
+
+**Tech Stack:** Python • Streamlit • Pandas • NLP
+
+**Features**
+- 📄 Resume parsing
+- 🎯 Job description matching
+- 📊 Candidate ranking
+- 🤖 AI-powered scoring
+- 📈 Recruiter-friendly dashboard
+
+---
+
+### 🏭 [AI Manufacturing Quality Prediction](https://github.com/meenakshi930/AI-Manufacturing-Quality-Prediction)
+
+A Machine Learning project that predicts manufacturing quality using production data and data analysis techniques.
+
+**Tech Stack:** Python • Pandas • Machine Learning
 
 ---
 
