@@ -2,7 +2,7 @@
 
 # 👩‍💻 Meenakshi Gupta
 
-### AI/ML Student | B.Tech CSE (AIML) | AI Intern @ Redrob AI
+### AI/ML Student | B.Tech CSE (AIML) 
 
 🚀 Passionate about Machine Learning, Generative AI, and Building Real-World AI Applications
 
