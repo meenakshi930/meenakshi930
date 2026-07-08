@@ -28,8 +28,6 @@ class Meenakshi:
 
     education = "B.Tech in Computer Science (AI & ML)"
 
-    role = "AI Intern @ Redrob AI"
-
     currently_learning = [
         "Python",
         "Machine Learning",
