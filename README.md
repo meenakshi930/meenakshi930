@@ -331,16 +331,6 @@ My Java learning and problem-solving repository focused on Core Java, Data Struc
 
 ---
 
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meenakshi930&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
 ## 📫 Connect With Me
 
 <div align="center">
