@@ -44,45 +44,33 @@ I organize my repositories into dedicated collections for learning, development 
 
 ---
 
-## 🛠️ Languages & Technologies
+
+
+
+## 💻 Languages & Technologies
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=java,python,mysql" />
 </p>
 
-### Backend & Web Development
+### AI / Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,flask,html,css,js,maven" />
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-### Artificial Intelligence & Data Science
+### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
 </p>
 
-### Databases & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,azure" />
-</p>
-
-### Developer Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,eclipse,raspberrypi" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
-</p>
+---
 
 ---
 
