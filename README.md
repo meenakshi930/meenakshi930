@@ -1,19 +1,18 @@
+
 # 👩‍💻 Meenakshi Gupta
 
 <div align="center">
 
 ### B.Tech CSE (AI & ML) | Aspiring Software Engineer & AI/ML Engineer
 
-🚀 Building Software Solutions | Exploring Artificial Intelligence | Solving Problems
+**Building Software. Exploring Intelligence. Solving Problems.**
 
-💻 **Java • Python • SQL • DSA • Machine Learning • Generative AI**
+💻 Java • Python • SQL • DSA • AI/ML
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;Practicing+Data+Structures+%26+Algorithms;Exploring+Machine+Learning;Building+Generative+AI+Applications;Learning+%26+Building+Every+Day" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;Building+Intelligent+Applications;Practicing+Data+Structures+%26+Algorithms;Exploring+AI+and+Machine+Learning;Learn.+Build.+Improve.+Repeat." />
 
 <p>
-<a href="https://komarev.com/ghpvc/?username=meenakshi930">
-<img src="https://komarev.com/ghpvc/?username=meenakshi930&style=for-the-badge" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=meenakshi930&style=for-the-badge&color=blue" />
 </p>
 
 </div>
@@ -26,292 +25,187 @@ I'm a Computer Science undergraduate specializing in Artificial Intelligence and
 
 - 🎓 Pursuing B.Tech in Computer Science & Engineering (AI & ML).
 - 💻 Strengthening problem-solving skills through Data Structures & Algorithms using Java.
-- ☕ Exploring Core Java, OOP, Collections Framework and Software Development.
-- 🤖 Learning Machine Learning, Deep Learning and Generative AI.
-- 🔨 Building real-world software and AI-powered applications.
-- 🧠 Exploring AI Agents, LLMs and applied AI technologies.
-- 🎯 Career Interests: Software Development Engineer (SDE) | AI/ML Engineer | Generative AI Engineer.
-
-```python
-class Meenakshi:
-
-    education = "B.Tech CSE (AI & ML)"
-
-    career_interests = [
-        "Software Development",
-        "Machine Learning Engineering",
-        "Generative AI Engineering"
-    ]
-
-    programming_languages = [
-        "Java",
-        "Python",
-        "SQL"
-    ]
-
-    currently_learning = [
-        "Data Structures & Algorithms",
-        "Core Java",
-        "Python for AI/ML",
-        "NumPy & Pandas",
-        "Machine Learning",
-        "Generative AI"
-    ]
-
-    motto = "Learn. Build. Improve. Repeat."
-```
+- ⚙️ Exploring backend development with Java and Spring Boot.
+- 🤖 Learning Machine Learning, Deep Learning, Generative AI and AI Agents.
+- 🌱 Interested in open-source development and collaborative engineering.
+- 🎯 Career Interests: Software Engineering, AI/ML Engineering and Generative AI.
 
 ---
 
-## 🌱 Currently Learning
+## 📂 Explore My Work
 
-### 💻 Software Development Track
+I organize my repositories into dedicated collections for learning, development and innovation.
 
-- Java Programming
-- Object-Oriented Programming (OOP)
-- Java Collections Framework
-- Data Structures & Algorithms
-- Problem Solving with LeetCode
-- SQL and DBMS
-- Operating Systems
-- Computer Networks
-- Software Engineering Fundamentals
-
-### 🤖 AI/ML Engineering Track
-
-- Python Programming
-- NumPy and Pandas
-- Data Analysis
-- Machine Learning Fundamentals
-- Deep Learning and Neural Networks
-- Convolutional Neural Networks (CNNs)
-- Generative AI and Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Agentic AI
+| Collection | Description |
+|---|---|
+| 📚 [Learning & Practice](https://github.com/stars/meenakshi930/lists/learning-practice) | DSA, Java, Core CS, AI/ML and hands-on technical practice |
+| 🚀 [Featured Projects](https://github.com/stars/meenakshi930/lists/featured-projects) | Software Engineering and AI-powered applications |
+| 🏆 [Hackathons & Competitions](https://github.com/stars/meenakshi930/lists/hackathons-competitions) | Projects built during hackathons and innovation challenges |
 
 ---
 
-## 🏆 Certifications
-
-<p align="left">
-<img src="https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/AI--900-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-</p>
-
-| Certification | Issuer | Status |
-|---|---|---|
-| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | ✅ Completed |
-| Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | ✅ Completed |
-
-**Credentials**
-
-- [AZ-900 Certificate](https://github.com/meenakshi930/meenakshi930/blob/main/Azure%20fundamental.pdf)
-- [AI-900 Certificate](https://github.com/meenakshi930/meenakshi930/blob/main/Azure%20AI%20Fundamentals.pdf)
-
----
-
-## 💻 Languages & Technologies
+## 🛠️ Languages & Technologies
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,mysql" />
+<img src="https://skillicons.dev/icons?i=java,python" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
-### AI / Data Science
+### Backend & Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=spring,flask,html,css,js,maven" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-### Tools & Platforms
+### Artificial Intelligence & Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" />
+</p>
+
+### Databases & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,azure" />
+</p>
+
+### Developer Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,eclipse,raspberrypi" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛠️ 1. DebugForge – AI-Powered Debugging Agent
+### 🛠️ DebugForge — Autonomous AI Debugging Agent
 
-An AI-powered debugging project focused on automating and assisting software debugging workflows using an agent-based architecture.
+A test-driven autonomous debugging and code repair agent that analyzes failing Python tests, localizes errors, generates minimal patches and verifies repairs.
 
-**Tech Stack**
+- Automated failure analysis and source-code localization.
+- AI-powered patch generation and validation.
+- Isolated repair and test verification workflow.
+- 21 automated tests passed.
 
-- Python
-- AI Agents
-- Nebius Token Factory
-- Pytest
+**Tech Stack:** Python, Pytest, Python AST, AI Agents, Nebius Token Factory.
 
-**Highlights**
+🔗 [View Repository](https://github.com/meenakshi930/DebugForge)
 
-- 🤖 AI-assisted debugging workflows
-- 🔍 Automated testing and validation
-- ⚙️ Agent orchestration
-- 🧪 Test-driven development
-- ✅ 21 tests passed during testing
+### 🌿 Disease Leaf Classifier — Edge AI for Agriculture
 
-🔗 **[GitHub Repository](https://github.com/meenakshi930/DebugForge)**
+An AI-powered crop disease detection system designed for offline inference on Raspberry Pi using computer vision and deep learning.
 
----
+- Image-based crop disease classification.
+- Lightweight TensorFlow Lite inference.
+- Flask-based diagnostic interface.
+- Raspberry Pi and camera integration.
 
-### 🌿 2. Disease Leaf Classifier – AI-Powered Crop Disease Detection(in progress)
+**Tech Stack:** Python, TensorFlow Lite, MobileNetV3, Flask, Raspberry Pi.
 
-An ongoing AI-powered agriculture project focused on identifying crop leaf diseases using computer vision and deploying the solution on Raspberry Pi.
+🔗 [View Repository](https://github.com/meenakshi930/DiseaseLeafClassifier)
 
-**Tech Stack**
+### 🌍 EcoPulse AI — Gamified Biodiversity Exploration
 
-- Python
-- Machine Learning / Deep Learning
-- Computer Vision
-- Raspberry Pi 4 Model B
-- Camera Module
+A gamified application that encourages users to discover, explore and document biodiversity using real-world species data.
 
-**Planned Features**
+**Tech Stack:** Python, Streamlit, iNaturalist API.
 
-- 🌱 Crop leaf disease identification
-- 📸 Image-based disease detection
-- 🧠 AI-based prediction
-- 📍 GPS integration
-- 📟 Raspberry Pi-based deployment
+🔗 [View Repository](https://github.com/meenakshi930/ecopulse-ai)
 
-🚧 **Status:** Currently in Development.
+### 🧑‍💼 Redrob AI Candidate Ranker
 
-🔗 **[GitHub Repository](https://github.com/meenakshi930/DiseaseLeafClassifier)**
+A candidate evaluation and ranking system that analyzes resumes against job descriptions using skill matching, experience scoring and career quality analysis.
 
----
+**Tech Stack:** Python, Pandas, Streamlit, Docker.
 
-### 🌍 3. EcoPulse AI – Gamified Biodiversity Exploration
+🔗 [View Repository](https://github.com/meenakshi930/redrob-candidate-ranker)
 
-A Streamlit-based application that gamifies biodiversity exploration and encourages users to discover and document nature.
+### 🤖 AI Career Mentor Agent
 
-**Tech Stack**
+An AI-powered career guidance application focused on skill gap analysis, career recommendations and personalized learning roadmaps.
 
-- Python
-- Streamlit
-- iNaturalist API
+**Tech Stack:** Python, Streamlit, Pandas, Google Gemini API.
 
-**Features**
+🔗 [View Repository](https://github.com/meenakshi930/AI-Career-Mentor-Agent)
 
-- 🌱 Biodiversity exploration
-- 🔎 Species discovery
-- 🎮 Gamified exploration experience
-- 🌍 Real-world biodiversity data integration
+<br/>
 
-🔗 **[GitHub Repository](https://github.com/meenakshi930/ecopulse-ai)**
+**[Explore All Featured Projects →](https://github.com/stars/meenakshi930/lists/featured-projects)**
 
 ---
 
-### 🧑‍💼 4. Redrob AI Candidate Ranker
+## 📚 Learning & Development
 
-A candidate ranking system developed during the Redrob AI Hackathon. It evaluates resumes against job descriptions using multiple scoring factors.
+I maintain dedicated repositories to document my technical learning, implementations and problem-solving journey.
 
-**Tech Stack**
+| Repository | Focus Areas |
+|---|---|
+| ☕ [Algorithmic-Java](https://github.com/meenakshi930/Algorithmic-Java) | Core Java, OOP, Collections, DSA and problem-solving |
+| 🐍 [Python-to-AI](https://github.com/meenakshi930/Python-to-AI) | Python, NumPy, Pandas, Machine Learning and Deep Learning |
 
-- Python
-- Streamlit
-- Pandas
-- Docker
-
-**Features**
-
-- 🎯 Resume Ranking
-- 🏷️ Skill Matching
-- 📈 Experience Scoring
-- 📊 Recruiter Dashboard
-- 🔍 Career Quality Analysis
-- 🛡️ Fraud Profile Detection
-
-🔗 **[GitHub Repository](https://github.com/meenakshi930/redrob-candidate-ranker)**
+**[Explore All Learning Repositories →](https://github.com/stars/meenakshi930/lists/learning-practice)**
 
 ---
 
-### 🤖 5. AI Career Mentor Agent
+## 🌱 Currently Learning
 
-An AI-powered career guidance application that uses the Google Gemini API to analyze user skills, identify skill gaps, and generate personalized learning roadmaps.
+### 💻 Software Engineering Track
 
-**Tech Stack**
+- Data Structures & Algorithms
+- Core Java and Collections Framework
+- Spring Boot and REST APIs
+- SQL and Database Management Systems
+- Operating Systems and Computer Networks
+- Software Engineering Fundamentals
 
-- Python
-- Streamlit
-- Pandas
-- Google Gemini API
+### 🤖 AI/ML Engineering Track
 
-**Features**
-
-- 🎯 Personalized Career Roadmap
-- 📊 Skill Gap Analysis
-- 📈 Match Score Calculation
-- 💡 Learning Recommendations
-- 👨‍💻 Career Suggestions
-
-🔗 **[GitHub Repository](https://github.com/meenakshi930/AI-Career-Mentor-Agent)**
-
----
-
-### 🏭 6. AI Manufacturing Quality Prediction
-
-A Machine Learning project that predicts manufacturing quality using production data and data analysis techniques.
-
-**Tech Stack**
-
-- Python
-- Pandas
-- Machine Learning
-
-🔗 **[GitHub Repository](https://github.com/meenakshi930/AI-Manufacturing-Quality-Prediction)**
+- Python for Artificial Intelligence
+- Data Analysis and Data Processing
+- Machine Learning Algorithms
+- Deep Learning and Neural Networks
+- CNN, RNN, LSTM and GRU
+- Generative AI and Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Agentic AI
 
 ---
 
-## 📚 Learning Repositories
+## 🏅 Certifications
 
-I maintain dedicated repositories to document my learning journey, practice technical concepts, and strengthen my foundations in Software Development and Artificial Intelligence.
+<p align="left">
+<img src="https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/AI--900-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/SC--900-Security_Compliance_and_Identity-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+</p>
 
-### 🐍 Python-to-AI
-
-My learning repository dedicated to Python programming and its applications in Artificial Intelligence and Machine Learning.
-
-**Topics**
-
-- Python Fundamentals
-- NumPy
-- Pandas
-- Data Analysis
-- Machine Learning Fundamentals
-- Deep Learning
-- Generative AI
-
-🔗 **[Explore Python-to-AI](https://github.com/meenakshi930/Python-to-AI)**
-
-### ☕ Algorithmic-Java
-
-My Java learning and problem-solving repository focused on Core Java, Data Structures, Algorithms, and competitive programming fundamentals.
-
-**Topics**
-
-- Java Fundamentals
-- Object-Oriented Programming
-- Java Collections Framework
-- Generics
-- Arrays and Strings
-- Data Structures
-- Algorithms
-- LeetCode Problem Solving
-
-🔗 **[Explore Algorithmic-Java](https://github.com/meenakshi930/Algorithmic-Java)**
+| Certification | Issuer | Credential |
+|---|---|---|
+| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | [View Certificate](./Azure%20fundamental.pdf) |
+| Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | [View Certificate](./Azure%20AI%20Fundamentals.pdf) |
+| Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) | Microsoft | [View Certificate](./SC-900.pdf) |
 
 ---
 
-## 🏅 Hackathons & Technical Activities
+## 🏆 Hackathons & Technical Activities
 
 - 🚀 Nebius × NVIDIA Global AI Hackathon
 - 🤖 Redrob AI Hackathon
 - 🌐 Hacktoberfest
+
+Passionate about collaborative development, innovation, open-source software and solving real-world challenges through technology.
+
+**[Explore Hackathon Projects →](https://github.com/stars/meenakshi930/lists/hackathons-competitions)**
 
 ---
 
@@ -325,7 +219,7 @@ My Java learning and problem-solving repository focused on Core Java, Data Struc
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=meenakshi930&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=meenakshi930&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -339,6 +233,10 @@ My Java learning and problem-solving repository focused on Core Java, Data Struc
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
+<a href="https://leetcode.com/u/developer_meenaksh/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
 <a href="https://github.com/meenakshi930">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -349,10 +247,12 @@ My Java learning and problem-solving repository focused on Core Java, Data Struc
 
 <div align="center">
 
-### ✨ Code • Learn • Build • Innovate ✨
+### Learn. Build. Improve. Repeat.
 
-**Aspiring Software Engineer | AI/ML Enthusiast**
+**Software Engineering × Artificial Intelligence**
 
-*"Success is built one commit at a time."*
+*Building today, engineering tomorrow.*
+
+⭐ Thanks for visiting my profile!
 
 </div>
