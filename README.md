@@ -183,7 +183,7 @@ I maintain dedicated repositories to document my technical learning, implementat
 |---|---|---|
 | Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | [View Certificate](./Azure%20fundamental.pdf) |
 | Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | [View Certificate](./Azure%20AI%20Fundamentals.pdf) |
-| Microsoft Certified: Azure Data Fundamentals (DP-900) | Microsoft | [View Certificate](./DP-900.pdf) |
+| Microsoft Certified: Azure Data Fundamentals (DP-900) | Microsoft | [View Certificate](https://github.com/meenakshi930/meenakshi930/blob/main/dp-900.pdf) |
 | Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) | Microsoft | [View Certificate](./SC-900.pdf) |
 
 ---
