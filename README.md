@@ -26,9 +26,10 @@ I'm a Computer Science undergraduate specializing in Artificial Intelligence and
 - 🎓 Pursuing B.Tech in Computer Science & Engineering (AI & ML).
 - 💻 Strengthening problem-solving skills through Data Structures & Algorithms using Java.
 - ⚙️ Exploring backend development with Java and Spring Boot.
+- 📊 Developing hands-on skills in data analysis and visualization using Python.
 - 🤖 Learning Machine Learning, Deep Learning, Generative AI and AI Agents.
 - 🌱 Interested in open-source development and collaborative engineering.
-- 🎯 Career Interests: Software Engineering, AI/ML Engineering and Generative AI.
+- 🎯 Career Interests: AI/ML Engineering, Generative AI and Software Engineering.
 
 ---
 
@@ -44,12 +45,9 @@ I organize my repositories into dedicated collections for learning, development 
 
 ---
 
-
-
-
 ## 💻 Languages & Technologies
 
-### Programming Languages
+### Programming Languages & Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,python,mysql" />
@@ -61,16 +59,16 @@ I organize my repositories into dedicated collections for learning, development 
 <img src="https://skillicons.dev/icons?i=python" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
 ### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
-
----
 
 ---
 
@@ -139,7 +137,7 @@ I maintain dedicated repositories to document my technical learning, implementat
 | Repository | Focus Areas |
 |---|---|
 | ☕ [Algorithmic-Java](https://github.com/meenakshi930/Algorithmic-Java) | Core Java, OOP, Collections, DSA and problem-solving |
-| 🐍 [Python-to-AI](https://github.com/meenakshi930/Python-to-AI) | Python, NumPy, Pandas, Machine Learning and Deep Learning |
+| 🐍 [Python-to-AI](https://github.com/meenakshi930/Python-to-AI) | Python, NumPy, Pandas, Matplotlib, Data Visualization, Machine Learning and Deep Learning |
 
 **[Explore All Learning Repositories →](https://github.com/stars/meenakshi930/lists/learning-practice)**
 
@@ -147,25 +145,28 @@ I maintain dedicated repositories to document my technical learning, implementat
 
 ## 🌱 Currently Learning
 
-### 💻 Software Engineering Track
-
-- Data Structures & Algorithms
-- Core Java and Collections Framework
-- Spring Boot and REST APIs
-- SQL and Database Management Systems
-- Operating Systems and Computer Networks
-- Software Engineering Fundamentals
-
 ### 🤖 AI/ML Engineering Track
 
 - Python for Artificial Intelligence
-- Data Analysis and Data Processing
+- Numerical Computing with NumPy
+- Data Analysis and Manipulation with Pandas
+- Data Visualization with Matplotlib
 - Machine Learning Algorithms
 - Deep Learning and Neural Networks
 - CNN, RNN, LSTM and GRU
 - Generative AI and Large Language Models
 - Retrieval-Augmented Generation (RAG)
 - AI Agents and Agentic AI
+
+### 💻 Software Engineering Track
+
+- Data Structures & Algorithms
+- Core Java and Collections Framework
+- Object-Oriented Programming
+- Spring Boot and REST APIs
+- SQL and Database Management Systems
+- Operating Systems and Computer Networks
+- Software Engineering Fundamentals
 
 ---
 
@@ -174,6 +175,7 @@ I maintain dedicated repositories to document my technical learning, implementat
 <p align="left">
 <img src="https://img.shields.io/badge/AZ--900-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/AI--900-Azure_AI_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/DP--900-Azure_Data_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/SC--900-Security_Compliance_and_Identity-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
@@ -181,6 +183,7 @@ I maintain dedicated repositories to document my technical learning, implementat
 |---|---|---|
 | Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | [View Certificate](./Azure%20fundamental.pdf) |
 | Microsoft Certified: Azure AI Fundamentals (AI-900) | Microsoft | [View Certificate](./Azure%20AI%20Fundamentals.pdf) |
+| Microsoft Certified: Azure Data Fundamentals (DP-900) | Microsoft | [View Certificate](./DP-900.pdf) |
 | Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) | Microsoft | [View Certificate](./SC-900.pdf) |
 
 ---
