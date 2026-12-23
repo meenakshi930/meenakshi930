@@ -195,7 +195,7 @@ Currently exploring open-source development and preparing for future contributio
 </div>
 
 ---
-
+<div align="center">
 
 ### Learn. Build. Improve. Repeat.
 
