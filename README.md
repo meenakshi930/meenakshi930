@@ -165,17 +165,37 @@ Currently exploring open-source development and preparing for future contributio
 
 **[Explore hackathon projects →](https://github.com/stars/meenakshi930/lists/hackathons-competitions)**
 
+
 ## 07 / GitHub activity
 
 <div align="center">
+
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=meenakshi930&show_icons=true&theme=github_dark&hide_border=true&title_color=22d3ee" alt="GitHub statistics" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meenakshi930&layout=compact&theme=github_dark&hide_border=true&title_color=22d3ee" alt="Repository language statistics" />
+
+<br/>
 
 <img src="https://streak-stats.demolab.com/?user=meenakshi930&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meenakshi930&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</div>
+
+### 🐍 My Contribution Journey
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meenakshi930/meenakshi930/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meenakshi930/meenakshi930/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/meenakshi930/meenakshi930/output/github-snake.svg" width="100%" />
+</picture>
+
+<p><i>Every contribution is a step towards becoming a better engineer.</i></p>
+
+</div>
 
 ---
+
 
 ### Learn. Build. Improve. Repeat.
 
